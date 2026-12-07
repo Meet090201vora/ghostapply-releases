@@ -1,37 +1,37 @@
 {
-  "version": "0.6.3",
-  "notes": "Fix LinkedIn sign-in on Mac; setup works on company networks",
+  "version": "0.6.4",
+  "notes": "Foundit: new filters (posted, experience, salary, job type) and job search fix; India location prompt; removed Remote only switch",
   "download_url": "https://getmoonshift.com/download",
-  "pub_date": "2026-12-07T21:09:31Z",
+  "pub_date": "2026-12-07T22:08:43Z",
   "engine": {
-    "version": "0.6.3",
-    "content_hash": "7282710be87a09d473fcfabe23b3048dc93ea3d6a87dacfbf8949e84c0b96153",
-    "deps_hash": "dc007e37f1bee996fc313ae421619e803eb3270bf44173380ac99879d7f4d17e",
+    "version": "0.6.4",
+    "content_hash": "481ed3760aee14dc7b72ef570e17b71e60930261a64f532b21e716557361a257",
+    "deps_hash": "43f85b5612ed84160eedfad192662084ea2d30c83b91e1b1988ad2c79dce969a",
     "zip": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/ghostapply-engine.zip",
-      "sha256": "3020fdd0e8a6444fc061cee572e8a39fb893fa132d2c4115de648620c0d87684",
-      "size": 956918
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/ghostapply-engine.zip",
+      "sha256": "70c7cfc75f6863f0cdddc51e5c52adc616ea301390055d53f8d6e37246921fcb",
+      "size": 959097
     },
     "tar": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/ghostapply-engine.tar.gz",
-      "sha256": "315658842f60dd77198cd92babd85488da5d60d0200c32cec4b177a5c10748dd",
-      "size": 917146
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/ghostapply-engine.tar.gz",
+      "sha256": "9f7463dab7840b24d983506819882775cdba9abb285f70ee919beb1a02c1d0d4",
+      "size": 919460
     }
   },
   "shell": {
-    "version": "0.6.3",
+    "version": "0.6.4",
     "auto": true
   },
   "downloads": {
     "windows": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/Moonshift_0.6.3_x64-setup.exe",
-      "file": "Moonshift_0.6.3_x64-setup.exe",
-      "size": 18973472
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift_0.6.4_x64-setup.exe",
+      "file": "Moonshift_0.6.4_x64-setup.exe",
+      "size": 18975154
     },
     "mac": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/Moonshift_0.6.3_universal.dmg",
-      "file": "Moonshift_0.6.3_universal.dmg",
-      "size": 43129729
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift_0.6.4_universal.dmg",
+      "file": "Moonshift_0.6.4_universal.dmg",
+      "size": 43132851
     }
   }
 }

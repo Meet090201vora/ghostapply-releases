@@ -1,19 +1,19 @@
 {
-  "version": "0.6.3",
-  "notes": "Fix LinkedIn sign-in on Mac; setup works on company networks",
-  "pub_date": "2026-12-07T21:09:31Z",
+  "version": "0.6.4",
+  "notes": "Foundit: new filters (posted, experience, salary, job type) and job search fix; India location prompt; removed Remote only switch",
+  "pub_date": "2026-12-07T22:08:43Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/Moonshift_0.6.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTlNTmh4TmpPUWo2Z1dETDVndzdMRHd4RzZ3NjBBOFVmZVBlRFhOa1pNWGVGMWJUN0VZY093TjIraWRhaHRLNWFiNVNjNnNWdEI5U0xNNWxrUDJsRWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3NDc3CWZpbGU6TW9vbnNoaWZ0XzAuNi4zX3g2NC1zZXR1cC5leGUKNlh6YWloNGhZMUsxRGFsMmhwWlVvU0trVkdoak9HYXR6aHNZQnN0WFB3eFVQZHRWaXRDVUVyam10bXMzSjJhNGFMTk5vNFhnc3NyYzBNYnhIL05iRFE9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift_0.6.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXludWNBMEpseUZmenRFTmZLTGNWdzJvUHpoTStqVzd3U3JGTVB5YXZOTVFOc0tYck41ZlYvYnV5QVg4YmFqY3JiRHk3aDJmTnFlc2pUVFhyZWlCRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgxMzAwCWZpbGU6TW9vbnNoaWZ0XzAuNi40X3g2NC1zZXR1cC5leGUKWmxiRHNKaE1zSEUxbnBzRG9nNld2bndUZjJRN3hLbkFqOGNmZlZpN2NHY2psUW8wYkJkOUxwVFpzdm9NLzFJa3lOZDZDbG83SDJTWStmTzhiYVl0RGc9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTJuTEU0aVhrNUU3OGVGMllFUG9WUm94QXI4dCtDenBwK3FNUTVkSE9iSFNyNTE4Y2hnVjhuN282eXVoSUxnTFN2VDI3c2hFMTlhcGIvOUlSUWdoK2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3NzUxCWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKVGwvSkFYdGdRVjdkQk5tS3hoOGJEMzFpU1RLTkdwRGxIVCtPOVQ2R0VncXpwTDNnSWpzM29SNUZBdEZjR09KTDdzNEtMNFRlekFUNnpheEM0MU8yQXc9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXovZmFtQzdOZnR6SVRKNVpDK1NBNkE0ck1LVFZTejhiQVhuOSs0ampKa3dqeXdJOEFqYVc1amRRQUMvYnh4M3Q0V1JLcWRCRGFLemJkVTBxT1ZLZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTc2CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKemQvVW4rNWRNZXFQRlkydjMwS0U3OEZCTkczeUkrQWRTUzhXM0ZvZmZyRjdPRG9TUitFaFczdktpdjluZXBCTzVaSm45VWs5Mmt6Y0pYdVA4RUN0QVE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.3/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTJuTEU0aVhrNUU3OGVGMllFUG9WUm94QXI4dCtDenBwK3FNUTVkSE9iSFNyNTE4Y2hnVjhuN282eXVoSUxnTFN2VDI3c2hFMTlhcGIvOUlSUWdoK2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc3NzUxCWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKVGwvSkFYdGdRVjdkQk5tS3hoOGJEMzFpU1RLTkdwRGxIVCtPOVQ2R0VncXpwTDNnSWpzM29SNUZBdEZjR09KTDdzNEtMNFRlekFUNnpheEM0MU8yQXc9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXovZmFtQzdOZnR6SVRKNVpDK1NBNkE0ck1LVFZTejhiQVhuOSs0ampKa3dqeXdJOEFqYVc1amRRQUMvYnh4M3Q0V1JLcWRCRGFLemJkVTBxT1ZLZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTc2CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKemQvVW4rNWRNZXFQRlkydjMwS0U3OEZCTkczeUkrQWRTUzhXM0ZvZmZyRjdPRG9TUitFaFczdktpdjluZXBCTzVaSm45VWs5Mmt6Y0pYdVA4RUN0QVE9PQo="
     }
   }
 }
