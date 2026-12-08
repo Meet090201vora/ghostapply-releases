@@ -1,19 +1,19 @@
 {
-  "version": "0.6.4",
-  "notes": "Foundit: new filters (posted, experience, salary, job type) and job search fix; India location prompt; removed Remote only switch",
-  "pub_date": "2026-12-07T22:08:43Z",
+  "version": "0.6.5",
+  "notes": "Greenhouse: place search with suggestions, date posted/salary/work type/employment type filters, applying in the new job layout, confirmed submissions; Answers is now Your applications",
+  "pub_date": "2026-12-08T23:14:19Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift_0.6.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXludWNBMEpseUZmenRFTmZLTGNWdzJvUHpoTStqVzd3U3JGTVB5YXZOTVFOc0tYck41ZlYvYnV5QVg4YmFqY3JiRHk3aDJmTnFlc2pUVFhyZWlCRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgxMzAwCWZpbGU6TW9vbnNoaWZ0XzAuNi40X3g2NC1zZXR1cC5leGUKWmxiRHNKaE1zSEUxbnBzRG9nNld2bndUZjJRN3hLbkFqOGNmZlZpN2NHY2psUW8wYkJkOUxwVFpzdm9NLzFJa3lOZDZDbG83SDJTWStmTzhiYVl0RGc9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift_0.6.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXhwZjNuWTBFZkhpOWpGQXg2VCtGQlVvd2h6dHdwWklSbk5XaGpGb29BRU9jSEJScit5K3dXNUZsMzRML1N2RFRxdlhJSmRaQzhIZHVoMTFCOW0zclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNjM3CWZpbGU6TW9vbnNoaWZ0XzAuNi41X3g2NC1zZXR1cC5leGUKUTBqalkwRkNlcDVsdlh4bmhwZ0tIUDA1L1hxZEdiYzlDeWRDQ0dhVng3elJhRWtkbWdkYnlNZktxNm1DaTBkL2srVEZEWUM0R0NEZ0lySndKNUpaQ1E9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXovZmFtQzdOZnR6SVRKNVpDK1NBNkE0ck1LVFZTejhiQVhuOSs0ampKa3dqeXdJOEFqYVc1amRRQUMvYnh4M3Q0V1JLcWRCRGFLemJkVTBxT1ZLZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTc2CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKemQvVW4rNWRNZXFQRlkydjMwS0U3OEZCTkczeUkrQWRTUzhXM0ZvZmZyRjdPRG9TUitFaFczdktpdjluZXBCTzVaSm45VWs5Mmt6Y0pYdVA4RUN0QVE9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTczdlQ5YXRJQlRJVk1NcnB3bDFFTG1FMXIyRS8wUzZFNm8rM0gxME0wSGpMQ1ZxUXI0VmZwN21FOHh6cDVpcW9saEozdjZ0M3ByWkIzM3hvK1lWRGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNDI3CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYWxhRXpnc0JBT1lsYm1rTFRmK3hTTXExa1JYUUR3blZrM0pJTkYrbzQwbnBjL3JYU0FjSnJGdWpEeHlMaGFRdFRRNFF1MTlib2hacmVWTFhKbGcxQ3c9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.4/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXovZmFtQzdOZnR6SVRKNVpDK1NBNkE0ck1LVFZTejhiQVhuOSs0ampKa3dqeXdJOEFqYVc1amRRQUMvYnh4M3Q0V1JLcWRCRGFLemJkVTBxT1ZLZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgwOTc2CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKemQvVW4rNWRNZXFQRlkydjMwS0U3OEZCTkczeUkrQWRTUzhXM0ZvZmZyRjdPRG9TUitFaFczdktpdjluZXBCTzVaSm45VWs5Mmt6Y0pYdVA4RUN0QVE9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTczdlQ5YXRJQlRJVk1NcnB3bDFFTG1FMXIyRS8wUzZFNm8rM0gxME0wSGpMQ1ZxUXI0VmZwN21FOHh6cDVpcW9saEozdjZ0M3ByWkIzM3hvK1lWRGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNDI3CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYWxhRXpnc0JBT1lsYm1rTFRmK3hTTXExa1JYUUR3blZrM0pJTkYrbzQwbnBjL3JYU0FjSnJGdWpEeHlMaGFRdFRRNFF1MTlib2hacmVWTFhKbGcxQ3c9PQo="
     }
   }
 }
