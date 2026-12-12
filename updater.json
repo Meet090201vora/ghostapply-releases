@@ -1,19 +1,19 @@
 {
-  "version": "0.6.5",
-  "notes": "Greenhouse: place search with suggestions, date posted/salary/work type/employment type filters, applying in the new job layout, confirmed submissions; Answers is now Your applications",
-  "pub_date": "2026-12-08T23:14:19Z",
+  "version": "0.6.6",
+  "notes": "New boards: Lever and Ashby. Alerts and Popups to notify user",
+  "pub_date": "2026-12-12T22:07:46Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift_0.6.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYXhwZjNuWTBFZkhpOWpGQXg2VCtGQlVvd2h6dHdwWklSbk5XaGpGb29BRU9jSEJScit5K3dXNUZsMzRML1N2RFRxdlhJSmRaQzhIZHVoMTFCOW0zclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNjM3CWZpbGU6TW9vbnNoaWZ0XzAuNi41X3g2NC1zZXR1cC5leGUKUTBqalkwRkNlcDVsdlh4bmhwZ0tIUDA1L1hxZEdiYzlDeWRDQ0dhVng3elJhRWtkbWdkYnlNZktxNm1DaTBkL2srVEZEWUM0R0NEZ0lySndKNUpaQ1E9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.6/Moonshift_0.6.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTVaVGRVZEozN0djNUphUEs3MkJMT3lZZlpvdnFTOE9FQy9RMEtLcTJoU0JIY1AyVGovRVZYSHhNTXo1dmNCVnNSSi84TGJFNEYva2RjSS96dkJIWkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEzMjM2CWZpbGU6TW9vbnNoaWZ0XzAuNi42X3g2NC1zZXR1cC5leGUKSnk0U2FsMHNwYldSRHMrekNLUW00VHpYSk96NTVFZkMwNGZzQzNWbFg2SnRoOUdrVnJ2V1RHTXY0MkhtQ2hublBxUXY3RWFTempQSFliWVpnUWk5Q2c9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTczdlQ5YXRJQlRJVk1NcnB3bDFFTG1FMXIyRS8wUzZFNm8rM0gxME0wSGpMQ1ZxUXI0VmZwN21FOHh6cDVpcW9saEozdjZ0M3ByWkIzM3hvK1lWRGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNDI3CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYWxhRXpnc0JBT1lsYm1rTFRmK3hTTXExa1JYUUR3blZrM0pJTkYrbzQwbnBjL3JYU0FjSnJGdWpEeHlMaGFRdFRRNFF1MTlib2hacmVWTFhKbGcxQ3c9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.6/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTdUTTFibEoveWNXbzhsb1I3SFFXbDNrOUIxUHdiRFhWVDdwQ1pkbTFJdGw0cDN3c3JsMklGQUhDbGlFN2d3elNWNmhPNTBpNWx5VU95UEQzOWZMdkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEyODI4CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYmJwMFpXdkRLSzlDTmd5R0hTZkU5MGJSMmFqZDBRUlZQQVArRkV1RVhwU1RyTFptRHdzSEV0dVlxVGN0dEJlLys0clN1c0xLb0czZzRjSlQyN3UwRFE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.5/Moonshift.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTczdlQ5YXRJQlRJVk1NcnB3bDFFTG1FMXIyRS8wUzZFNm8rM0gxME0wSGpMQ1ZxUXI0VmZwN21FOHh6cDVpcW9saEozdjZ0M3ByWkIzM3hvK1lWRGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzcxNDI3CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYWxhRXpnc0JBT1lsYm1rTFRmK3hTTXExa1JYUUR3blZrM0pJTkYrbzQwbnBjL3JYU0FjSnJGdWpEeHlMaGFRdFRRNFF1MTlib2hacmVWTFhKbGcxQ3c9PQo="
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.6/Moonshift.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTlB5UDhoM05aYTdUTTFibEoveWNXbzhsb1I3SFFXbDNrOUIxUHdiRFhWVDdwQ1pkbTFJdGw0cDN3c3JsMklGQUhDbGlFN2d3elNWNmhPNTBpNWx5VU95UEQzOWZMdkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEyODI4CWZpbGU6TW9vbnNoaWZ0LmFwcC50YXIuZ3oKYmJwMFpXdkRLSzlDTmd5R0hTZkU5MGJSMmFqZDBRUlZQQVArRkV1RVhwU1RyTFptRHdzSEV0dVlxVGN0dEJlLys0clN1c0xLb0czZzRjSlQyN3UwRFE9PQo="
     }
   }
 }
