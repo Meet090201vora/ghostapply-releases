@@ -3,4 +3,3 @@ wrangler.jsonc
 .assetsignore
 .git
 .github
-netlify.toml

@@ -1,8 +1,14 @@
+# Content-Security-Policy: scripts only from this site, plus the two one-line inline scripts in
+# <head> (theme and motion), allowed by hash. If either one-liner changes, recompute its hash:
+#   printf '%s' '<script contents>' | openssl dgst -sha256 -binary | openssl base64
+# connect-src lists the early access Worker and the GitHub fallbacks the download page uses.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-b1Q9wp6MGWII7+X9m7R2lGidcMBmjyttKsF1JJeUeb4=' 'sha256-zGRG7TUbC5wrpaGfq+njKoY6k8HsbeCzJpHxjyR8uGs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://ghostapply-server.meetvora090201.workers.dev https://api.github.com https://raw.githubusercontent.com; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
 
 /latest.json
   Access-Control-Allow-Origin: *
