@@ -1,37 +1,37 @@
 {
-  "version": "0.6.7",
-  "notes": "New: Recommendations (beta), jobs matched to your profile every day. Greenhouse jobs can now be auto-applied from their public application page. Cleaner page headers and one font across the app.",
+  "version": "0.6.8",
+  "notes": "Links now open in your default browser. Recommendations open instantly with your last matches, and early matches appear within seconds while the rest are checked. Company list grows to 100.",
   "download_url": "https://getmoonshift.com/download",
-  "pub_date": "2026-12-14T22:09:04Z",
+  "pub_date": "2026-12-17T01:50:52Z",
   "engine": {
-    "version": "0.6.7",
-    "content_hash": "470aacc4bd6c8f1513451a616839b85242b7c1c5550e8fab0d783f8a5cea6674",
-    "deps_hash": "42f5112130ff62dd4164efd22bc01486bfcaf2acaa487bccc46474d561bddce6",
+    "version": "0.6.8",
+    "content_hash": "49717aae821c326209b71e6681028a33d930d1005439a5ad9b2c88fec6471bbc",
+    "deps_hash": "a6ddc5c3bceda455c059cf6c283501c569cf042b011a0eea61d0b752e8a1c32b",
     "zip": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.7/ghostapply-engine.zip",
-      "sha256": "ee199d05a004fec72027626f0b897e3632e5cfc4dd93b75ade3a0af54fd8047a",
-      "size": 3495282
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.8/ghostapply-engine.zip",
+      "sha256": "5051f967ef86a8bd23719d0d2ab2deff13298a0291a3f1a9a5b50a40ce2926ae",
+      "size": 3503872
     },
     "tar": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.7/ghostapply-engine.tar.gz",
-      "sha256": "b6fd3994a6d6ce724fd4b019935c2ae83b11238aec559fe2ff5842b0a60491d9",
-      "size": 3387878
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.8/ghostapply-engine.tar.gz",
+      "sha256": "1e6d78e791598280d47988b726013ae55b264ae4abb456d4f69049e61c3ee097",
+      "size": 3399632
     }
   },
   "shell": {
-    "version": "0.6.7",
+    "version": "0.6.8",
     "auto": true
   },
   "downloads": {
     "windows": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.7/Moonshift_0.6.7_x64-setup.exe",
-      "file": "Moonshift_0.6.7_x64-setup.exe",
-      "size": 21490872
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.8/Moonshift_0.6.8_x64-setup.exe",
+      "file": "Moonshift_0.6.8_x64-setup.exe",
+      "size": 21500115
     },
     "mac": {
-      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.7/Moonshift_0.6.7_universal.dmg",
-      "file": "Moonshift_0.6.7_universal.dmg",
-      "size": 45640885
+      "url": "https://github.com/Meet090201vora/ghostapply-releases/releases/download/v0.6.8/Moonshift_0.6.8_universal.dmg",
+      "file": "Moonshift_0.6.8_universal.dmg",
+      "size": 45643486
     }
   }
 }
